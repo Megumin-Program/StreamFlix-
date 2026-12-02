@@ -1,0 +1,29 @@
+flowchart TD
+    classDef inicio fill:#003366,stroke:#001a33,stroke-width:2px,color:#ffffff,font-weight:bold
+    classDef proceso fill:#e6f0ff,stroke:#0052cc,stroke-width:2px,color:#00264d
+    classDef decision fill:#fff3cd,stroke:#d39e00,stroke-width:2px,color:#664d03
+    classDef fin fill:#1e7e34,stroke:#114b1f,stroke-width:2px,color:#ffffff,font-weight:bold
+
+    A(["DATOS DE ENTRADA<br/>(Historial, Calificaciones, Metadatos)"]):::inicio
+    B["<b>FILTRADO COLABORATIVO</b><br/>Similitud entre usuarios"]:::proceso
+    C["<b>ANÁLISIS DE CONTENIDO</b><br/>Género, Año, Duración"]:::proceso
+    D["<b>MODELO HÍBRIDO EN JAVA</b><br/>Fusión de puntajes"]:::proceso
+    E{"<b>ÁRBOL DE DECISIÓN</b><br/>(Recorrido Recursivo)<br/>¿Género = Ciencia Ficción?"}:::decision
+    F{"¿Rating >= 4.0?"}:::decision
+    G["Sugerir Estrenos Populares<br/>de Drama / Acción"]:::proceso
+    H["Sugerir Top Sci-Fi<br/>(Ej: Interstellar / Dune)"]:::proceso
+    I["Sugerir Clásicos Sci-Fi<br/>(Ej: Matrix)"]:::proceso
+    J(["VALIDACIÓN (5-Fold Cross-Validation)<br/>Salida: Recomendación Personalizada"]):::fin
+
+    A --> B
+    A --> C
+    B --> D
+    C --> D
+    D --> E
+    E -- "Sí" --> F
+    E -- "No" --> G
+    F -- "Sí" --> H
+    F -- "No" --> I
+    H --> J
+    I --> J
+    G --> J

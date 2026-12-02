@@ -1,0 +1,10 @@
+# Archivos compilados de Java
+*.class
+*.jar
+
+# Configuración local de editores y SO
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
