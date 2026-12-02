@@ -1,5 +1,6 @@
 # Sistema de Recomendación de Películas – StreamFlix
 
+**Entregable:** Entregable Final SENATI  
 **Autor:** Gómez Bernardo, Ferdinand Elvis  
 **Lenguaje:** Java (JDK 21, 100% estándar sin librerías externas)
 
